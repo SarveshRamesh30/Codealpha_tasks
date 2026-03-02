@@ -1,0 +1,196 @@
+<!DOCTYPE html>    
+<html lang="en">    
+<head>    
+    <meta charset="UTF-8">    
+    <title>Image Gallery</title>    
+    
+    <style>    
+        body {    
+            font-family: 'Segoe UI', Tahoma, sans-serif;    
+            margin: 0;    
+            padding: 20px;    
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border: 10px solid white;   
+            box-sizing: border-box;
+        }    
+    
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        header p {
+            max-width: 800px;
+            margin: 10px auto;
+            font-size: 16px;
+        }
+    
+        h1 {    
+            text-align: center;    
+            color: white;    
+            margin-bottom: 10px;    
+            letter-spacing: 2px;    
+        }    
+    
+        .gallery {    
+            display: grid;    
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));    
+            gap: 20px;    
+            max-width: 1200px;    
+            margin: auto;    
+        }    
+    
+        .card {    
+            background: white;    
+            border-radius: 12px;    
+            overflow: hidden;    
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);    
+            transition: transform 0.4s ease, box-shadow 0.4s ease;    
+        }    
+    
+        .card:hover {    
+            transform: translateY(-10px);    
+            box-shadow: 0 15px 30px rgba(0,0,0,0.35);    
+        }    
+    
+        .card img {    
+            width: 100%;    
+            height: 200px;    
+            object-fit: cover;    
+            display: block;    
+        }    
+    
+        .caption {    
+            padding: 10px;    
+            text-align: center;    
+            font-weight: bold;    
+            background: linear-gradient(to right, #ff9966, #ff5e62);    
+            color: white;    
+        }
+
+        .order-details {
+            background: white;
+            padding: 20px;
+            margin: 40px auto;
+            max-width: 800px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .order-details h2 {
+            margin-bottom: 10px;
+            color: #764ba2;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 15px;
+            font-weight: bold;
+        }
+    
+        @media (max-width: 600px) {    
+            h1 {    
+                font-size: 22px;    
+            }    
+        }    
+    </style>    
+</head>    
+    
+<body>    
+
+    <header>
+        <h1><u>MY IMAGE GALLERY</u></h1>
+        <p>
+            Welcome to my personal image gallery. This collection showcases my selected works and memorable captures.
+            All images displayed here are part of my creative portfolio and available for viewing and orders.
+        </p>
+    </header>
+    
+    <div class="gallery">    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.32.49 PM.jpeg">    
+            <div class="caption">Image 1</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.32.49 PM (1).jpeg">    
+            <div class="caption">Image 2</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.32.50 PM (1).jpeg">    
+            <div class="caption">Image 3</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.32.50 PM (2).jpeg">    
+            <div class="caption">Image 4</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.32.50 PM.jpeg">    
+            <div class="caption">Image 5</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.32.50 PM (3).jpeg">    
+            <div class="caption">Image 6</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.32.50 PM (4).jpeg">    
+            <div class="caption">Image 7</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.33.31 PM.jpeg">    
+            <div class="caption">Image 8</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.33.32 PM.jpeg">    
+            <div class="caption">Image 9</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.33.32 PM (1).jpeg">    
+            <div class="caption">Image 10</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.33.32 PM (3).jpeg">    
+            <div class="caption">Image 11</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.33.32 PM (4).jpeg">    
+            <div class="caption">Image 12</div>    
+        </div>    
+    
+        <div class="card">    
+            <img src="C:\Users\Sarvesh\Downloads\WhatsApp Image 2026-01-30 at 9.33.32 PM (2).jpeg">    
+            <div class="caption">Image 13</div>    
+        </div>    
+    
+    </div>    
+
+    <div class="order-details">
+        <h2>Paid Order Details</h2>
+        <p>For custom image prints, digital copies, or paid artworks, please contact below.</p>
+        <p>• Hand drawn artworks Available</p>
+        <p>• Custom Edits on Request</p>
+        <p>• Bulk Orders Accepted</p>
+        <p><strong>Payment Mode:</strong> UPI / Bank Transfer / Cash</p>
+    </div>
+
+    <footer>
+        Contact: 9940385882 <br>
+        © 2026 Sarvesh R | All Rights Reserved
+    </footer>
+    
+</body>    
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarvesh R | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+
+header{
+    background:#111;
+    padding:15px 60px;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:teal;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:26px;
+    color:white;
+    cursor:pointer;
+}
+
+
+section{
+    padding:110px 60px;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(to right, #008080, #004d4d);
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:white;
+    color:#004d4d;
+    border-radius:6px;
+    text-decoration:none;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#ddd;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#004d4d;
+}
+
+/* CARDS */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#008080;
+    color:white;
+    padding:10px 18px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.profile-pic{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-bottom:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+@media(max-width:768px){
+    nav ul{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        right:40px;
+        top:60px;
+        background:#111;
+        padding:20px;
+    }
+
+    nav ul.active{
+        display:flex;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>Sarvesh R</h2>
+<div class="menu-toggle">&#9776;</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<img src="C:\Users\Sarvesh\OneDrive\Pictures\WhatsApp Image 2026-02-19 at 8.39.29 PM.jpeg" alt="Sarvesh R" class="profile-pic">
+
+<h1>Hello, I'm Sarvesh 👋</h1>
+<p>Computer Science Engineering Student | Frontend Developer</p>
+<p>Chennai Institute of Technology</p>
+<a href="#projects" class="btn">View My Work</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p style="text-align:center; max-width:800px; margin:auto;">
+I am Sarvesh Ramesh, currently pursuing Bachelor of Engineering in Computer Science Engineering at Chennai Institute of Technology.
+I am passionate about coding, problem-solving, and building simple yet effective web applications.
+I continuously improve my technical and communication skills and actively solve problems on platforms like LeetCode and Skillrack.
+</p>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card-container">
+<div class="card">
+<h3>Chennai Institute of Technology</h3>
+<p>B.E - Computer Science Engineering (2025-2029)</p>
+<p>CGPA: 9.2 (Sem 1)</p>
+</div>
+
+<div class="card">
+<h3>Sethu Bhaskara Matriculation HR SEC School</h3>
+<p>HSC: 95.5%</p>
+<h3>Smt Krishna Moolchand Maheswari Vivekananda Vidyalaya Matriculation School</h3>
+<p>SSLC: 97%</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="card-container">
+
+<div class="card">
+<h3>Registration Form</h3>
+<p>Designed a Talent Meet registration form ensuring smooth data collection and validation.</p>
+<p><strong>Tech:</strong> HTML, CSS, JS</p>
+</div>
+
+<div class="card">
+<h3>Tic Tac Toe Game</h3>
+<p>Developed interactive game logic using Python including input validation and result evaluation.</p>
+<p><strong>Tech:</strong> C++</p>
+</div>
+
+<div class="card">
+<h3>Image Gallery</h3>
+<p>Responsive image gallery with modern layout and hover effects.</p>
+<p><strong>Tech:</strong> HTML, CSS, JS</p>
+</div>
+
+<div class="card">
+<h3>Calculator</h3>
+<p>Responsive Modern Calculator with layouts and hover effects.</p>
+<p><strong>Tech:</strong> HTML, CSS, JS</p>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">C</div>
+<div class="skill">C++</div>
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Communication</div>
+</div>
+</section>
+
+<section>
+<h2>Certifications</h2>
+<div class="card-container">
+<div class="card">
+<p>C, C++, Python, Java - Global Tech (2026)</p>
+</div>
+<div class="card">
+<p>Python Essentials - Cisco (2025)</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Internship</h2>
+<div class="card">
+<p>Frontend Development Intern - CodeAlpha (2026)</p>
+</div>
+</section>
+
+<section>
+<h2>Achievements</h2>
+<div class="card-container">
+<div class="card">
+<p>Solved 100+ LeetCode Problems</p>
+</div>
+<div class="card">
+<p>Solved 100+ Skillrack Problems</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p style="text-align:center;">Email: <a href="sarveshrameshkr@gmail.com">sarveshrameshkr@gmail.com</a></p>
+<p style="text-align:center;">Phone: 9940385882</p>
+<p style="text-align:center;">GitHub: <a href="https://github.com//SarveshRamesh30">https://github.com//SarveshRamesh30</a></p>
+<p style="text-align:center;">Linkedin:<a href="https://www.linkedin.com/in/sarvesh_ramesh-85b728383">https://www.linkedin.com/in/sarvesh_ramesh-85b728383</a></p>
+</section>
+
+<footer>
+<p>© 2026 Sarvesh R | All Rights Reserved</p>
+</footer>
+
+<script>
+const toggle=document.querySelector(".menu-toggle");
+const navLinks=document.querySelector("nav ul");
+
+toggle.addEventListener("click",()=>{
+navLinks.classList.toggle("active");
+});
+</script>
+
+</body>
+</html
